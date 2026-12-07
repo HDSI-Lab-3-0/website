@@ -8,8 +8,6 @@ interface EventsAppProps {
 	events: CollectionEntry<"events">[];
 }
 
-const mailingListUrl = "https://forms.gle/ZJpHG1mCB6ShiYJy9";
-
 export default function EventsApp({ events }: EventsAppProps) {
 	const upcomingEvents = useMemo(
 		() => events
@@ -49,20 +47,7 @@ export default function EventsApp({ events }: EventsAppProps) {
 									<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
 								</svg>
 							</div>
-							<h3 className="events-empty-title">No upcoming events right now</h3>
-							<p className="events-empty-text">
-								We are planning on our next round of workshops, showcases, and community events.
-								Check back soon for new opportunities, or{" "}
-								<a href={mailingListUrl} target="_blank" rel="noopener noreferrer">
-									sign up for our mailing list
-								</a>.
-							</p>
-							<p className="events-empty-text">
-								<strong>Fall & Winter opportunities are coming soon.</strong>
-								<br />
-								We&apos;re currently planning our Fall 2026 and Winter 2027 workshops, programs, and events.
-								New opportunities will be posted by <strong>October 2026</strong>.
-							</p>
+							<h3 className="events-empty-title">Check back soon for Winter Quarter 2027 workshop offerings!</h3>
 						</div>
 					)}
 				</section>
